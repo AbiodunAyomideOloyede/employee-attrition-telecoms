@@ -1,0 +1,201 @@
+Employee ID,Department,Gender,Age Group,Education Level,Years at Company,Salary Band,Performance Score,Job Satisfaction,Promotions Received,Left Company,Reason for Leaving
+EMP0001,HR,Female,30-39,High School,3,Entry (< 150k),2,High,0,Yes,Better Offer
+EMP0002,Sales,Female,30-39,BSc,2,Mid (150k-300k),5,Low,2,Yes,Relocation
+EMP0003,IT,Male,20-29,BSc,8,Executive (450k+),2,Low,4,No,Still Employed
+EMP0004,Marketing,Female,20-29,High School,10,Entry (< 150k),4,High,5,No,Still Employed
+EMP0005,HR,Female,20-29,OND,14,Senior (300k-450k),4,High,13,No,Still Employed
+EMP0006,Customer Service,Female,30-39,MSc,2,Entry (< 150k),3,High,0,No,Still Employed
+EMP0007,IT,Male,40-49,OND,11,Mid (150k-300k),3,High,11,No,Still Employed
+EMP0008,HR,Male,30-39,MSc,5,Senior (300k-450k),2,Medium,5,No,Still Employed
+EMP0009,Marketing,Male,20-29,HND,1,Mid (150k-300k),3,Medium,1,Yes,Relocation
+EMP0010,IT,Female,30-39,OND,14,Mid (150k-300k),2,High,8,No,Still Employed
+EMP0011,IT,Male,30-39,High School,12,Mid (150k-300k),2,Low,12,No,Still Employed
+EMP0012,Customer Service,Female,40-49,OND,5,Executive (450k+),5,High,4,No,Still Employed
+EMP0013,Network Operations,Female,20-29,High School,0,Senior (300k-450k),5,Medium,0,No,Still Employed
+EMP0014,Network Operations,Male,50+,OND,13,Mid (150k-300k),1,Low,4,No,Still Employed
+EMP0015,Sales,Male,50+,OND,9,Executive (450k+),5,High,2,Yes,Personal Reasons
+EMP0016,Network Operations,Male,20-29,HND,15,Entry (< 150k),3,Medium,2,Yes,Relocation
+EMP0017,Marketing,Male,30-39,MSc,2,Executive (450k+),2,Low,2,No,Still Employed
+EMP0018,Finance,Female,30-39,HND,13,Executive (450k+),5,Low,11,No,Still Employed
+EMP0019,HR,Male,50+,OND,11,Senior (300k-450k),4,High,5,Yes,Better Offer
+EMP0020,Finance,Male,30-39,High School,7,Senior (300k-450k),1,High,0,No,Still Employed
+EMP0021,Sales,Male,50+,OND,10,Entry (< 150k),2,Medium,3,No,Still Employed
+EMP0022,Finance,Female,50+,HND,15,Mid (150k-300k),4,High,13,Yes,Career Growth
+EMP0023,IT,Male,20-29,BSc,14,Executive (450k+),1,High,5,No,Still Employed
+EMP0024,Customer Service,Male,50+,HND,6,Senior (300k-450k),2,Medium,1,Yes,Poor Management
+EMP0025,Marketing,Male,20-29,HND,3,Entry (< 150k),1,High,3,Yes,Poor Management
+EMP0026,Sales,Female,20-29,HND,5,Mid (150k-300k),4,Medium,3,No,Still Employed
+EMP0027,HR,Female,30-39,High School,15,Mid (150k-300k),3,High,1,No,Still Employed
+EMP0028,Sales,Male,50+,High School,15,Senior (300k-450k),2,High,2,No,Still Employed
+EMP0029,Finance,Male,30-39,OND,2,Senior (300k-450k),4,High,2,No,Still Employed
+EMP0030,Finance,Female,20-29,BSc,1,Senior (300k-450k),4,Low,1,No,Still Employed
+EMP0031,HR,Female,30-39,MSc,10,Mid (150k-300k),4,High,4,No,Still Employed
+EMP0032,Marketing,Male,50+,OND,2,Entry (< 150k),5,Low,0,No,Still Employed
+EMP0033,Network Operations,Female,40-49,OND,4,Executive (450k+),1,High,1,No,Still Employed
+EMP0034,HR,Male,50+,BSc,9,Senior (300k-450k),1,Low,4,No,Still Employed
+EMP0035,Network Operations,Female,20-29,BSc,3,Executive (450k+),5,High,1,Yes,Low Salary
+EMP0036,HR,Male,50+,High School,8,Senior (300k-450k),3,High,4,Yes,Poor Management
+EMP0037,Network Operations,Male,30-39,High School,4,Senior (300k-450k),2,Low,3,No,Still Employed
+EMP0038,Sales,Male,20-29,High School,4,Senior (300k-450k),3,Low,3,No,Still Employed
+EMP0039,Network Operations,Male,20-29,MSc,11,Executive (450k+),3,High,10,No,Still Employed
+EMP0040,Marketing,Male,30-39,HND,13,Executive (450k+),2,High,12,No,Still Employed
+EMP0041,Sales,Female,40-49,BSc,5,Executive (450k+),4,Low,1,No,Still Employed
+EMP0042,Marketing,Female,20-29,BSc,3,Mid (150k-300k),4,High,2,Yes,Poor Management
+EMP0043,Customer Service,Female,30-39,MSc,0,Senior (300k-450k),4,Medium,0,Yes,Better Offer
+EMP0044,HR,Male,40-49,OND,12,Senior (300k-450k),1,High,4,No,Still Employed
+EMP0045,Network Operations,Male,40-49,HND,1,Entry (< 150k),3,Low,1,No,Still Employed
+EMP0046,Finance,Male,20-29,MSc,6,Mid (150k-300k),4,High,6,No,Still Employed
+EMP0047,IT,Female,40-49,OND,2,Executive (450k+),5,Medium,0,No,Still Employed
+EMP0048,Network Operations,Female,40-49,BSc,13,Mid (150k-300k),3,Low,10,Yes,Poor Management
+EMP0049,Finance,Female,20-29,HND,9,Mid (150k-300k),3,Medium,9,Yes,Personal Reasons
+EMP0050,IT,Male,30-39,High School,14,Senior (300k-450k),5,Medium,12,No,Still Employed
+EMP0051,Network Operations,Male,30-39,High School,10,Entry (< 150k),3,High,2,No,Still Employed
+EMP0052,Customer Service,Female,20-29,HND,15,Senior (300k-450k),4,Medium,6,No,Still Employed
+EMP0053,IT,Male,20-29,OND,7,Mid (150k-300k),1,Medium,7,Yes,Personal Reasons
+EMP0054,Customer Service,Female,30-39,OND,3,Senior (300k-450k),4,Low,2,No,Still Employed
+EMP0055,Marketing,Female,50+,BSc,13,Executive (450k+),2,Low,7,No,Still Employed
+EMP0056,Marketing,Female,50+,BSc,8,Executive (450k+),4,Low,1,Yes,Poor Management
+EMP0057,Network Operations,Male,20-29,High School,10,Mid (150k-300k),2,High,2,Yes,Career Growth
+EMP0058,IT,Male,50+,OND,13,Mid (150k-300k),4,High,6,Yes,Poor Management
+EMP0059,IT,Male,40-49,HND,15,Entry (< 150k),3,Medium,13,No,Still Employed
+EMP0060,Customer Service,Male,50+,HND,8,Senior (300k-450k),1,Medium,6,No,Still Employed
+EMP0061,Customer Service,Male,40-49,HND,0,Executive (450k+),5,Low,0,No,Still Employed
+EMP0062,Customer Service,Female,20-29,MSc,14,Mid (150k-300k),3,Medium,7,No,Still Employed
+EMP0063,Marketing,Male,40-49,MSc,12,Mid (150k-300k),3,High,11,No,Still Employed
+EMP0064,Customer Service,Male,20-29,BSc,2,Executive (450k+),1,High,2,Yes,Better Offer
+EMP0065,Customer Service,Female,20-29,BSc,15,Senior (300k-450k),5,High,8,No,Still Employed
+EMP0066,Finance,Female,30-39,HND,3,Executive (450k+),3,High,2,No,Still Employed
+EMP0067,HR,Male,30-39,OND,6,Entry (< 150k),1,Low,6,No,Still Employed
+EMP0068,Marketing,Male,40-49,HND,1,Mid (150k-300k),3,High,1,No,Still Employed
+EMP0069,Marketing,Male,40-49,HND,15,Entry (< 150k),3,Low,14,No,Still Employed
+EMP0070,Customer Service,Female,50+,BSc,8,Senior (300k-450k),4,Medium,4,No,Still Employed
+EMP0071,Marketing,Female,50+,MSc,2,Mid (150k-300k),2,Medium,2,No,Still Employed
+EMP0072,Sales,Female,40-49,MSc,15,Executive (450k+),2,Medium,8,Yes,Personal Reasons
+EMP0073,Finance,Female,20-29,OND,8,Senior (300k-450k),5,High,6,Yes,Career Growth
+EMP0074,Marketing,Female,50+,BSc,7,Senior (300k-450k),4,Medium,1,No,Still Employed
+EMP0075,IT,Female,40-49,MSc,7,Mid (150k-300k),4,Low,6,No,Still Employed
+EMP0076,HR,Male,40-49,OND,14,Mid (150k-300k),3,High,5,Yes,Relocation
+EMP0077,Marketing,Female,30-39,High School,5,Mid (150k-300k),4,Medium,4,No,Still Employed
+EMP0078,Marketing,Male,30-39,MSc,6,Mid (150k-300k),3,High,5,No,Still Employed
+EMP0079,Sales,Male,40-49,High School,1,Senior (300k-450k),2,Low,1,No,Still Employed
+EMP0080,Finance,Female,50+,High School,9,Senior (300k-450k),4,Medium,4,Yes,Better Offer
+EMP0081,Marketing,Male,50+,BSc,2,Mid (150k-300k),1,Low,0,No,Still Employed
+EMP0082,Marketing,Male,30-39,OND,9,Entry (< 150k),1,Low,9,No,Still Employed
+EMP0083,IT,Male,50+,OND,14,Executive (450k+),3,Low,4,No,Still Employed
+EMP0084,HR,Male,30-39,BSc,3,Executive (450k+),2,Medium,1,No,Still Employed
+EMP0085,Finance,Female,20-29,High School,2,Mid (150k-300k),4,Medium,1,No,Still Employed
+EMP0086,Customer Service,Male,40-49,HND,9,Executive (450k+),4,High,4,No,Still Employed
+EMP0087,Sales,Female,30-39,HND,7,Senior (300k-450k),3,High,4,Yes,Relocation
+EMP0088,Sales,Female,40-49,High School,14,Senior (300k-450k),4,Medium,7,No,Still Employed
+EMP0089,Finance,Male,40-49,MSc,1,Executive (450k+),3,Low,0,Yes,Better Offer
+EMP0090,Finance,Male,30-39,OND,1,Executive (450k+),4,Low,1,No,Still Employed
+EMP0091,IT,Male,20-29,BSc,15,Executive (450k+),4,Medium,10,No,Still Employed
+EMP0092,Network Operations,Male,50+,HND,13,Senior (300k-450k),3,Low,13,No,Still Employed
+EMP0093,Sales,Female,40-49,HND,10,Mid (150k-300k),1,Medium,0,No,Still Employed
+EMP0094,Sales,Male,40-49,BSc,6,Senior (300k-450k),5,Medium,6,No,Still Employed
+EMP0095,Network Operations,Male,40-49,BSc,4,Executive (450k+),4,Low,0,No,Still Employed
+EMP0096,Network Operations,Male,40-49,HND,0,Senior (300k-450k),1,High,0,No,Still Employed
+EMP0097,Sales,Female,40-49,BSc,4,Senior (300k-450k),5,Low,3,Yes,Personal Reasons
+EMP0098,IT,Male,30-39,MSc,4,Mid (150k-300k),5,Low,1,No,Still Employed
+EMP0099,Marketing,Female,50+,BSc,13,Mid (150k-300k),3,High,13,Yes,Work-Life Balance
+EMP0100,IT,Male,40-49,BSc,15,Mid (150k-300k),5,Low,10,No,Still Employed
+EMP0101,Finance,Female,40-49,HND,12,Mid (150k-300k),1,Medium,11,No,Still Employed
+EMP0102,HR,Male,20-29,HND,4,Senior (300k-450k),2,Low,2,No,Still Employed
+EMP0103,Sales,Female,30-39,MSc,14,Entry (< 150k),4,Low,1,No,Still Employed
+EMP0104,Network Operations,Female,20-29,HND,12,Senior (300k-450k),3,Low,6,No,Still Employed
+EMP0105,Marketing,Male,20-29,High School,1,Senior (300k-450k),2,Low,1,No,Still Employed
+EMP0106,IT,Male,20-29,MSc,3,Executive (450k+),4,High,0,No,Still Employed
+EMP0107,Marketing,Male,40-49,BSc,1,Mid (150k-300k),3,Medium,1,Yes,Low Salary
+EMP0108,Customer Service,Male,40-49,HND,2,Senior (300k-450k),5,Low,0,Yes,Low Salary
+EMP0109,HR,Male,30-39,High School,8,Senior (300k-450k),1,Medium,8,No,Still Employed
+EMP0110,IT,Male,40-49,HND,11,Executive (450k+),4,Low,4,Yes,Personal Reasons
+EMP0111,Marketing,Female,30-39,High School,15,Entry (< 150k),4,Low,9,No,Still Employed
+EMP0112,Marketing,Female,20-29,MSc,12,Mid (150k-300k),5,Low,0,No,Still Employed
+EMP0113,Marketing,Male,40-49,High School,7,Senior (300k-450k),2,Low,2,Yes,Work-Life Balance
+EMP0114,Network Operations,Female,40-49,BSc,14,Entry (< 150k),2,High,5,No,Still Employed
+EMP0115,Customer Service,Female,40-49,HND,4,Executive (450k+),5,Low,1,No,Still Employed
+EMP0116,Marketing,Male,40-49,HND,9,Executive (450k+),1,Medium,2,No,Still Employed
+EMP0117,Marketing,Female,40-49,MSc,11,Entry (< 150k),1,Medium,7,No,Still Employed
+EMP0118,Finance,Female,40-49,OND,12,Executive (450k+),1,Low,9,Yes,Better Offer
+EMP0119,Customer Service,Male,50+,High School,2,Senior (300k-450k),3,Low,0,No,Still Employed
+EMP0120,Network Operations,Female,20-29,OND,15,Entry (< 150k),2,Low,11,Yes,Poor Management
+EMP0121,HR,Male,40-49,MSc,4,Executive (450k+),1,Medium,2,No,Still Employed
+EMP0122,Customer Service,Female,30-39,High School,14,Senior (300k-450k),3,High,5,No,Still Employed
+EMP0123,IT,Male,20-29,MSc,8,Mid (150k-300k),4,High,0,No,Still Employed
+EMP0124,Customer Service,Female,30-39,BSc,4,Executive (450k+),1,Low,1,Yes,Relocation
+EMP0125,Marketing,Male,30-39,High School,0,Mid (150k-300k),2,Low,0,Yes,Relocation
+EMP0126,Customer Service,Male,30-39,BSc,0,Mid (150k-300k),5,Medium,0,Yes,Work-Life Balance
+EMP0127,HR,Male,20-29,HND,13,Senior (300k-450k),1,Medium,5,No,Still Employed
+EMP0128,Finance,Male,20-29,HND,7,Executive (450k+),5,Medium,0,No,Still Employed
+EMP0129,Marketing,Male,20-29,MSc,12,Senior (300k-450k),4,Low,1,No,Still Employed
+EMP0130,Finance,Female,30-39,HND,4,Entry (< 150k),3,Low,4,No,Still Employed
+EMP0131,Finance,Male,50+,HND,9,Senior (300k-450k),5,Medium,1,Yes,Career Growth
+EMP0132,IT,Female,40-49,HND,7,Mid (150k-300k),4,Medium,1,No,Still Employed
+EMP0133,Network Operations,Female,30-39,High School,8,Mid (150k-300k),4,High,1,Yes,Better Offer
+EMP0134,HR,Female,30-39,High School,11,Executive (450k+),5,High,8,No,Still Employed
+EMP0135,IT,Male,40-49,OND,11,Executive (450k+),1,Medium,5,No,Still Employed
+EMP0136,Finance,Female,50+,High School,6,Mid (150k-300k),2,High,4,No,Still Employed
+EMP0137,Marketing,Male,30-39,OND,8,Senior (300k-450k),4,Low,8,No,Still Employed
+EMP0138,HR,Female,30-39,High School,8,Entry (< 150k),3,Low,5,No,Still Employed
+EMP0139,Customer Service,Male,40-49,OND,4,Senior (300k-450k),1,High,0,No,Still Employed
+EMP0140,Customer Service,Female,50+,OND,12,Senior (300k-450k),3,High,11,No,Still Employed
+EMP0141,Finance,Male,20-29,MSc,2,Executive (450k+),2,High,0,No,Still Employed
+EMP0142,IT,Female,50+,HND,13,Senior (300k-450k),4,Medium,1,Yes,Low Salary
+EMP0143,Sales,Female,50+,OND,9,Senior (300k-450k),5,Low,3,No,Still Employed
+EMP0144,Sales,Female,40-49,MSc,0,Mid (150k-300k),2,High,0,No,Still Employed
+EMP0145,Sales,Male,40-49,OND,0,Senior (300k-450k),2,High,0,No,Still Employed
+EMP0146,Finance,Female,40-49,OND,11,Entry (< 150k),1,Medium,5,Yes,Better Offer
+EMP0147,IT,Female,20-29,MSc,13,Mid (150k-300k),4,High,2,No,Still Employed
+EMP0148,Sales,Male,20-29,HND,13,Executive (450k+),2,Medium,8,No,Still Employed
+EMP0149,Marketing,Male,40-49,OND,9,Executive (450k+),2,Medium,1,No,Still Employed
+EMP0150,Finance,Male,40-49,BSc,6,Executive (450k+),3,Low,5,No,Still Employed
+EMP0151,Sales,Male,30-39,HND,4,Mid (150k-300k),2,Low,0,Yes,Personal Reasons
+EMP0152,IT,Female,40-49,MSc,14,Senior (300k-450k),3,High,7,No,Still Employed
+EMP0153,Marketing,Male,20-29,High School,8,Senior (300k-450k),3,Low,7,Yes,Poor Management
+EMP0154,Network Operations,Male,20-29,HND,9,Entry (< 150k),5,Low,7,No,Still Employed
+EMP0155,Marketing,Male,50+,MSc,6,Mid (150k-300k),5,High,3,No,Still Employed
+EMP0156,HR,Male,30-39,MSc,2,Senior (300k-450k),1,High,1,No,Still Employed
+EMP0157,Network Operations,Male,40-49,MSc,9,Mid (150k-300k),3,Low,5,No,Still Employed
+EMP0158,Sales,Male,30-39,MSc,12,Mid (150k-300k),5,High,9,No,Still Employed
+EMP0159,Network Operations,Female,20-29,BSc,12,Entry (< 150k),3,Low,12,No,Still Employed
+EMP0160,HR,Male,40-49,MSc,2,Senior (300k-450k),5,Medium,0,Yes,Work-Life Balance
+EMP0161,Marketing,Male,30-39,MSc,15,Mid (150k-300k),2,High,3,Yes,Personal Reasons
+EMP0162,Marketing,Male,40-49,HND,4,Senior (300k-450k),2,High,4,Yes,Career Growth
+EMP0163,Sales,Female,30-39,BSc,13,Mid (150k-300k),4,Low,12,Yes,Career Growth
+EMP0164,Finance,Female,50+,MSc,7,Mid (150k-300k),2,Medium,7,No,Still Employed
+EMP0165,Marketing,Male,50+,MSc,12,Senior (300k-450k),4,High,12,No,Still Employed
+EMP0166,Sales,Female,40-49,High School,15,Executive (450k+),5,High,3,No,Still Employed
+EMP0167,Marketing,Male,50+,HND,5,Mid (150k-300k),5,High,0,No,Still Employed
+EMP0168,Network Operations,Female,20-29,High School,0,Mid (150k-300k),4,Low,0,No,Still Employed
+EMP0169,Network Operations,Male,40-49,High School,7,Entry (< 150k),1,Low,2,No,Still Employed
+EMP0170,Network Operations,Male,30-39,MSc,15,Senior (300k-450k),4,Medium,2,No,Still Employed
+EMP0171,Customer Service,Female,50+,High School,4,Senior (300k-450k),4,High,1,No,Still Employed
+EMP0172,Sales,Male,50+,OND,7,Senior (300k-450k),1,High,7,No,Still Employed
+EMP0173,Finance,Female,30-39,BSc,7,Executive (450k+),3,Medium,3,Yes,Work-Life Balance
+EMP0174,HR,Male,40-49,HND,2,Senior (300k-450k),1,Low,2,No,Still Employed
+EMP0175,Marketing,Male,40-49,MSc,15,Entry (< 150k),3,Medium,11,No,Still Employed
+EMP0176,Customer Service,Male,40-49,HND,3,Executive (450k+),2,High,2,No,Still Employed
+EMP0177,HR,Male,30-39,MSc,15,Senior (300k-450k),2,High,14,No,Still Employed
+EMP0178,Customer Service,Female,30-39,MSc,1,Executive (450k+),1,Medium,1,No,Still Employed
+EMP0179,Sales,Female,40-49,HND,6,Mid (150k-300k),1,Low,0,No,Still Employed
+EMP0180,IT,Female,40-49,OND,14,Executive (450k+),3,High,7,No,Still Employed
+EMP0181,Network Operations,Female,40-49,MSc,2,Executive (450k+),1,Medium,0,No,Still Employed
+EMP0182,Sales,Male,40-49,HND,2,Mid (150k-300k),3,Medium,1,No,Still Employed
+EMP0183,Network Operations,Male,40-49,HND,14,Entry (< 150k),5,Medium,0,Yes,Personal Reasons
+EMP0184,Network Operations,Male,20-29,BSc,5,Executive (450k+),2,Low,3,No,Still Employed
+EMP0185,Sales,Male,40-49,HND,7,Executive (450k+),3,Medium,0,No,Still Employed
+EMP0186,Network Operations,Female,20-29,MSc,11,Senior (300k-450k),5,High,6,No,Still Employed
+EMP0187,Customer Service,Female,30-39,MSc,3,Entry (< 150k),4,Low,0,No,Still Employed
+EMP0188,HR,Female,40-49,BSc,14,Mid (150k-300k),4,High,1,Yes,Personal Reasons
+EMP0189,HR,Female,40-49,BSc,14,Entry (< 150k),3,Low,4,Yes,Low Salary
+EMP0190,HR,Male,40-49,HND,5,Executive (450k+),5,High,1,Yes,Relocation
+EMP0191,Sales,Female,40-49,HND,11,Senior (300k-450k),4,Low,1,Yes,Better Offer
+EMP0192,HR,Female,40-49,HND,15,Senior (300k-450k),4,Low,2,Yes,Work-Life Balance
+EMP0193,HR,Male,30-39,OND,11,Entry (< 150k),2,Medium,0,No,Still Employed
+EMP0194,Customer Service,Male,30-39,MSc,9,Mid (150k-300k),3,Low,4,Yes,Low Salary
+EMP0195,Customer Service,Male,40-49,BSc,8,Entry (< 150k),5,Low,2,Yes,Career Growth
+EMP0196,HR,Female,20-29,BSc,10,Executive (450k+),1,High,9,Yes,Career Growth
+EMP0197,Marketing,Female,20-29,HND,13,Senior (300k-450k),4,Low,10,No,Still Employed
+EMP0198,Customer Service,Female,50+,HND,12,Mid (150k-300k),1,Low,6,Yes,Poor Management
+EMP0199,Customer Service,Female,30-39,BSc,10,Senior (300k-450k),3,Low,5,No,Still Employed
+EMP0200,Marketing,Female,20-29,BSc,11,Senior (300k-450k),3,High,4,No,Still Employed
